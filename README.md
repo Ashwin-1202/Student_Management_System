@@ -182,45 +182,60 @@ Password: Admin@123
 
 ## Login Screen
 
-![Login](screenshots/login.png)
+<img width="1102" height="702" alt="image" src="https://github.com/user-attachments/assets/9f2979bb-8390-439e-9ecb-ade8c896d6b2" />
+
 
 ---
 
 ## Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+<img width="1918" height="1137" alt="image" src="https://github.com/user-attachments/assets/fdc478c5-76fc-4ae9-a102-dadb8fe19647" />
+
 
 ---
 
 ## Student Management
 
-![Students](screenshots/students.png)
+<img width="1918" height="1140" alt="image" src="https://github.com/user-attachments/assets/4000fefd-7b68-42bb-ba6f-5a9708805536" />
+
 
 ---
 
 ## Department Management
 
-![Departments](screenshots/departments.png)
+<img width="1918" height="1138" alt="image" src="https://github.com/user-attachments/assets/54e31c62-d040-47a3-996b-3bc424d60017" />
 
 ---
 
 ## Attendance Management
 
-![Attendance](screenshots/attendance.png)
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/91893e14-2000-47d8-b22e-6804d39d3001" />
+
 
 ---
 
 ## Marks Management
 
-![Marks](screenshots/marks.png)
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/f90105c4-26b5-4101-a443-d4a44b157f20" />
+
 
 ---
 
 ## Fee Management
 
-![Fees](screenshots/fees.png)
+<img width="1918" height="1140" alt="image" src="https://github.com/user-attachments/assets/02451b8c-a3c8-43c6-86d7-72d56a24e6e4" />
+
 
 ---
+
+## Notification
+
+<img width="1918" height="1148" alt="image" src="https://github.com/user-attachments/assets/15879a00-da26-4b4a-a4b2-23787b45faba" />
+
+
+
+---
+
 
 # 🔒 Security Features
 
