@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Maven
+dependency-reduced-pom.xml
