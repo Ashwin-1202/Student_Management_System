@@ -1,14 +1,43 @@
 package com.sms.view;
 
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.Component;
+import java.awt.Cursor;
+import java.awt.Dimension;
+import java.awt.FlowLayout;
+import java.awt.Font;
+import java.awt.GradientPaint;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.GridBagLayout;
+import java.awt.Point;
+import java.awt.RenderingHints;
+import java.awt.event.KeyAdapter;
+import java.awt.event.KeyEvent;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
+import java.awt.event.MouseMotionAdapter;
+import java.awt.geom.RoundRectangle2D;
+
+import javax.swing.BorderFactory;
+import javax.swing.Box;
+import javax.swing.BoxLayout;
+import javax.swing.JButton;
+import javax.swing.JCheckBox;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JPasswordField;
+import javax.swing.JTextField;
+import javax.swing.SwingConstants;
+import javax.swing.SwingWorker;
+import javax.swing.Timer;
+import javax.swing.border.EmptyBorder;
+
 import com.sms.controller.LoginController;
 import com.sms.model.User;
 import com.sms.utils.UITheme;
-
-import javax.swing.*;
-import javax.swing.border.EmptyBorder;
-import java.awt.*;
-import java.awt.event.*;
-import java.awt.geom.RoundRectangle2D;
 
 /**
  * Login screen — modern split-panel design.
@@ -192,7 +221,7 @@ public class LoginFrame extends JFrame {
         btnReset.setAlignmentX(Component.LEFT_ALIGNMENT);
 
         // Default credentials hint
-        JLabel hint = new JLabel("Demo: admin / Admin@123");
+        JLabel hint = new JLabel("Done by Ashwin V.");
         hint.setFont(UITheme.FONT_SMALL);
         hint.setForeground(UITheme.TEXT_MUTED);
         hint.setAlignmentX(Component.LEFT_ALIGNMENT);
