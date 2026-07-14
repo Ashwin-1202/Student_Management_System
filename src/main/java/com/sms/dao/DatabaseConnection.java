@@ -6,10 +6,6 @@ import java.sql.SQLException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/**
- * Singleton DatabaseConnection class.
- * Manages JDBC connection to MySQL with auto-reconnect support.
- */
 public class DatabaseConnection {
 
     private static final Logger LOGGER = Logger.getLogger(DatabaseConnection.class.getName());
@@ -19,7 +15,7 @@ public class DatabaseConnection {
     private static final String PORT     = "3306";
     private static final String DATABASE = "student_management_system";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "Winv#1202";          // change as needed
+    private static final String PASSWORD = "Winv#1202";        
     private static final String URL =
         "jdbc:mysql://" + HOST + ":" + PORT + "/" + DATABASE
         + "?useSSL=false"
